@@ -1,0 +1,43 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# ---------- Virtual Environment ----------
+env/
+venv/
+.venv/
+
+# ---------- Environment Variables ----------
+.env
+
+# ---------- ML Artifacts ----------
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# ---------- Temporary Files ----------
+temp/
+uploads/
+*.tmp
+
+# ---------- OS Files ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Streamlit ----------
+.streamlit/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+
+# ---------- Node (if any later) ----------
+node_modules/
